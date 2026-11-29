@@ -1,44 +1,50 @@
 [
   {
-    "name": "David Carbajal",
-    "date": "16 Nov",
-    "gender": "hombre",
-    "photo": "Screenshot 2026-11-11 at 1.38.06 PM.png"
-  },
-  {
-    "name": "Milton Portillo",
-    "date": "17 Nov",
-    "gender": "hombre",
-    "photo": "Miltonp.jpg"
-  },
-  {
-    "name": "Joselyn Chinchilla",
-    "date": "19 Nov",
+    "name": "Keiry Guevara",
+    "date": "23 nov",
     "gender": "mujer",
-    "photo": "Chinchilla.jpg"
+    "photo": "keyrag.jpg"
   },
   {
-    "name": "Obeniel Chinchilla",
-    "date": "21 Nov",
+    "name": "Josue Carbajal",
+    "date": "23 Nov",
     "gender": "hombre",
-    "photo": "Chinchilla.jpg"
+    "photo": "josuec.jpg"
   },
   {
-    "name": "Lanin Agustin",
-    "date": "18 Nov",
-    "gender": "mujer",
-    "photo": ""
-  },
-  {
-    "name": "Amalia Valdez",
-    "date": "16 Nov",
-    "gender": "mujer",
-    "photo": ""
-  },
-  {
-    "name": "Israel Estrada",
-    "date": "20 Nov",
+    "name": "Lucas Valle",
+    "date": "23 Nov",
     "gender": "hombre",
-    "photo": "Israele.jpg"
+    "photo": "lucasv.jpg"
+  },
+  {
+    "name": "Giselle Serrano",
+    "date": "26 Nov",
+    "gender": "mujer",
+    "photo": "gisellec.jpg"
+  },
+  {
+    "name": "Marines Hernandez",
+    "date": "23 Nov",
+    "gender": "mujer",
+    "photo": "marinez.jpg"
+  },
+  {
+    "name": "Christopher Carbajal",
+    "date": "27 Nov",
+    "gender": "hombre",
+    "photo": "christoferc.jpg"
+  },
+  {
+    "name": "Cynthia Carbajal",
+    "date": "28 Nov",
+    "gender": "mujer",
+    "photo": "cynthiac.jpg"
+  },
+  {
+    "name": "Rosemary Carbajal",
+    "date": "26 Nov",
+    "gender": "mujer",
+    "photo": "rosemeric.jpg"
   }
 ]
