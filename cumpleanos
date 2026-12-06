@@ -1,50 +1,44 @@
 [
   {
-    "name": "Keiry Guevara",
-    "date": "23 nov",
+    "name": "Raquel Escobar",
+    "date": "29 nov",
     "gender": "mujer",
-    "photo": "keyrag.jpg"
+    "photo": "Raquele.jpg"
   },
   {
-    "name": "Josue Carbajal",
-    "date": "23 Nov",
-    "gender": "hombre",
-    "photo": "josuec.jpg"
-  },
-  {
-    "name": "Lucas Valle",
-    "date": "23 Nov",
-    "gender": "hombre",
-    "photo": "lucasv.jpg"
-  },
-  {
-    "name": "Giselle Serrano",
-    "date": "26 Nov",
+    "name": "Bryana Pineda",
+    "date": "29 Nov",
     "gender": "mujer",
-    "photo": "gisellec.jpg"
+    "photo": "Bryanap.jpg"
   },
   {
-    "name": "Marines Hernandez",
-    "date": "23 Nov",
+    "name": "Thelma Vega",
+    "date": "03 Dic",
     "gender": "mujer",
-    "photo": "marinez.jpg"
+    "photo": "Thelmav.jpg"
   },
   {
-    "name": "Christopher Carbajal",
-    "date": "27 Nov",
-    "gender": "hombre",
-    "photo": "christoferc.jpg"
-  },
-  {
-    "name": "Cynthia Carbajal",
-    "date": "28 Nov",
+    "name": "Oralia Albeño",
+    "date": "02 Dic",
     "gender": "mujer",
-    "photo": "cynthiac.jpg"
+    "photo": ""
   },
   {
-    "name": "Rosemary Carbajal",
-    "date": "26 Nov",
+    "name": "Magali Castro",
+    "date": "04 Dic",
     "gender": "mujer",
-    "photo": "rosemeric.jpg"
+    "photo": ""
+  },
+  {
+    "name": "Milvia Recinos",
+    "date": "05 Dic",
+    "gender": "mujer",
+    "photo": ""
+  },
+  {
+    "name": "Merines Hernandez",
+    "date": "01 Dic",
+    "gender": "mujer",
+    "photo": "marinezh.jpg"
   }
 ]
