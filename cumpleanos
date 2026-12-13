@@ -1,44 +1,50 @@
 [
   {
-    "name": "Raquel Escobar",
-    "date": "29 nov",
+    "name": "Yajaira Pinto",
+    "date": "06 de diciembre",
     "gender": "mujer",
-    "photo": "Raquele.jpg"
+    "photo": "ypinto.jpg"
   },
   {
-    "name": "Bryana Pineda",
-    "date": "29 Nov",
-    "gender": "mujer",
-    "photo": "Bryanap.jpg"
+    "name": "Emmanuel Carbajal",
+    "date": "08 de diciembre",
+    "gender": "hombre",
+    "photo": "ecarbajal.jpg"
   },
   {
-    "name": "Thelma Vega",
-    "date": "03 Dic",
+    "name": "Ashley Morales",
+    "date": "08 de diciembre",
     "gender": "mujer",
-    "photo": "Thelmav.jpg"
+    "photo": "amorales.jpg"
   },
   {
-    "name": "Oralia Albeño",
-    "date": "02 Dic",
+    "name": "Allison Leon",
+    "date": "10 de diciembre",
     "gender": "mujer",
+    "photo": "aleon.jpg"
+  },
+  {
+    "name": "Yeny Avila",
+    "date": "10 de diciembre",
+    "gender": "mujer",
+    "photo": "yavila.jpg"
+  },
+  {
+    "name": "Darwin Mendez",
+    "date": "09 de diciembre",
+    "gender": "hombre",
+    "photo": "dmendez.jpg"
+  },
+  {
+    "name": "Osiel Castro",
+    "date": "09 de diciembre",
+    "gender": "hombre",
     "photo": ""
   },
   {
-    "name": "Magali Castro",
-    "date": "04 Dic",
+    "name": "Elsy Chinchilla",
+    "date": "12 de diciembre",
     "gender": "mujer",
     "photo": ""
-  },
-  {
-    "name": "Milvia Recinos",
-    "date": "05 Dic",
-    "gender": "mujer",
-    "photo": ""
-  },
-  {
-    "name": "Merines Hernandez",
-    "date": "01 Dic",
-    "gender": "mujer",
-    "photo": "marinezh.jpg"
   }
 ]
