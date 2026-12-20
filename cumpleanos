@@ -1,50 +1,56 @@
 [
   {
-    "name": "Yajaira Pinto",
-    "date": "06 de diciembre",
-    "gender": "mujer",
-    "photo": "ypinto.jpg"
-  },
-  {
-    "name": "Emmanuel Carbajal",
-    "date": "08 de diciembre",
+    "name": "Luis Melara",
+    "date": "13 Dicember",
     "gender": "hombre",
-    "photo": "ecarbajal.jpg"
+    "photo": "Melara 1.jpg"
   },
   {
-    "name": "Ashley Morales",
-    "date": "08 de diciembre",
+    "name": "Shari Mejia",
+    "date": "13 Dicember",
     "gender": "mujer",
-    "photo": "amorales.jpg"
+    "photo": "mejia_.jpg"
   },
   {
-    "name": "Allison Leon",
-    "date": "10 de diciembre",
+    "name": "Zoe Avila",
+    "date": "09 Dicember",
     "gender": "mujer",
-    "photo": "aleon.jpg"
+    "photo": "zoe.jpg"
   },
   {
-    "name": "Yeny Avila",
-    "date": "10 de diciembre",
-    "gender": "mujer",
-    "photo": "yavila.jpg"
-  },
-  {
-    "name": "Darwin Mendez",
-    "date": "09 de diciembre",
+    "name": "Nilver Perez",
+    "date": "05 Dicember",
     "gender": "hombre",
-    "photo": "dmendez.jpg"
+    "photo": "perez.jpg"
   },
   {
-    "name": "Osiel Castro",
-    "date": "09 de diciembre",
+    "name": "Oswaldo Diaz",
+    "date": "16 Dicember",
     "gender": "hombre",
-    "photo": ""
+    "photo": "Diaz_.jpg"
   },
   {
-    "name": "Elsy Chinchilla",
-    "date": "12 de diciembre",
+    "name": "Reina Cortez",
+    "date": "16 Dicember",
     "gender": "mujer",
-    "photo": ""
+    "photo": "Reina_.jpg"
+  },
+  {
+    "name": "Oran Benitez",
+    "date": "16 Dicember",
+    "gender": "hombre",
+    "photo": "Benítez_.jpg"
+  },
+  {
+    "name": "Emmanuel Reinoso",
+    "date": "15 Dicember",
+    "gender": "hombre",
+    "photo": "Reinoso_.jpg"
+  },
+  {
+    "name": "Noa Ventura",
+    "date": "15 Dicember",
+    "gender": "mujer",
+    "photo": "Ventura_.jpg"
   }
 ]
