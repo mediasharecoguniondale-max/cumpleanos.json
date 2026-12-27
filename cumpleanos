@@ -1,56 +1,74 @@
 [
   {
-    "name": "Luis Melara",
-    "date": "13 Dicember",
-    "gender": "hombre",
-    "photo": "Melara 1.jpg"
-  },
-  {
-    "name": "Shari Mejia",
-    "date": "13 Dicember",
+    "name": "Leily Orozco",
+    "date": "19 Diciembre",
     "gender": "mujer",
-    "photo": "mejia_.jpg"
+    "photo": "lailio.jpg"
   },
   {
-    "name": "Zoe Avila",
-    "date": "09 Dicember",
+    "name": "Anthony Berrios",
+    "date": "22 Diciembre",
+    "gender": "hombre",
+    "photo": "Anthonyb.jpg"
+  },
+  {
+    "name": "Adelmo Valdez",
+    "date": "21 Diciembre",
+    "gender": "hombre",
+    "photo": "adelmov.jpg"
+  },
+  {
+    "name": "Elvis Pinto",
+    "date": "24 Diciembre",
+    "gender": "hombre",
+    "photo": "Elvisp.jpg"
+  },
+  {
+    "name": "Caleb Leiva",
+    "date": "25 Dicember",
+    "gender": "hombre",
+    "photo": "calebl.jpg"
+  },
+  {
+    "name": "Brenda Cuadra",
+    "date": "20 Diciembre",
     "gender": "mujer",
-    "photo": "zoe.jpg"
+    "photo": "Brendac.jpg"
   },
   {
-    "name": "Nilver Perez",
-    "date": "05 Dicember",
-    "gender": "hombre",
-    "photo": "perez.jpg"
-  },
-  {
-    "name": "Oswaldo Diaz",
-    "date": "16 Dicember",
-    "gender": "hombre",
-    "photo": "Diaz_.jpg"
-  },
-  {
-    "name": "Reina Cortez",
-    "date": "16 Dicember",
+    "name": "Evangeline Hernandez",
+    "date": "24 Diciembre",
     "gender": "mujer",
-    "photo": "Reina_.jpg"
+    "photo": "evangelinaH.jpg"
   },
   {
-    "name": "Oran Benitez",
-    "date": "16 Dicember",
-    "gender": "hombre",
-    "photo": "Benítez_.jpg"
-  },
-  {
-    "name": "Emmanuel Reinoso",
-    "date": "15 Dicember",
-    "gender": "hombre",
-    "photo": "Reinoso_.jpg"
-  },
-  {
-    "name": "Noa Ventura",
-    "date": "15 Dicember",
+    "name": "Jazmin Albeño",
+    "date": "24 Diciembre",
     "gender": "mujer",
-    "photo": "Ventura_.jpg"
+    "photo": ""
+  },
+  {
+    "name": "Alexandra Sagastume",
+    "date": "24 Diciembre",
+    "gender": "mujer",
+    "photo": "Alexandrag.jpg"
+  },
+  {
+    "name": "Cesar Gonzales",
+    "date": "26 Diciembre",
+    "gender": "hombre",
+    "photo": "cesarG.jpg"
+  },
+  {
+    "name": "Mirza Turcios",
+    "date": "26 Diciembre",
+    "gender": "mujer",
+    "photo": "mirsaT.jpg"
+  },
+  {
+    "name": "Karina Orellana",
+    "date": "22 Diciembre",
+    "gender": "mujer",
+    "photo": ""
   }
 ]
